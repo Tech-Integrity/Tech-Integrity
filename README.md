@@ -26,7 +26,6 @@
 | **Workspace e intranet** | Google Workspace, intranet corporativa e automações internas |
 | **Infraestrutura e segurança** | Hospedagem, gestão de acessos, backups e proteção de dados (LGPD) |
 | **Integrações** | Conexão entre as plataformas de recrutamento e gestão de talentos |
-| **Dados e indicadores** | Painéis de acompanhamento e relatórios para a gestão |
 
 ### Ferramentas
 
@@ -34,12 +33,6 @@
   <img src="https://img.shields.io/badge/HTML5-14213D?style=flat-square&logo=html5&logoColor=D9BE8C" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS-14213D?style=flat-square&logo=css&logoColor=D9BE8C" alt="CSS">
   <img src="https://img.shields.io/badge/JavaScript-14213D?style=flat-square&logo=javascript&logoColor=D9BE8C" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-14213D?style=flat-square&logo=typescript&logoColor=D9BE8C" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-14213D?style=flat-square&logo=python&logoColor=D9BE8C" alt="Python">
-  <img src="https://img.shields.io/badge/Next.js-14213D?style=flat-square&logo=nextdotjs&logoColor=D9BE8C" alt="Next.js">
-  <img src="https://img.shields.io/badge/Node.js-14213D?style=flat-square&logo=nodedotjs&logoColor=D9BE8C" alt="Node.js">
-  <img src="https://img.shields.io/badge/Google_Apps_Script-14213D?style=flat-square&logo=googleappsscript&logoColor=D9BE8C" alt="Google Apps Script">
-  <img src="https://img.shields.io/badge/SQLite-14213D?style=flat-square&logo=sqlite&logoColor=D9BE8C" alt="SQLite">
   <img src="https://img.shields.io/badge/Three.js-14213D?style=flat-square&logo=threedotjs&logoColor=D9BE8C" alt="Three.js">
   <img src="https://img.shields.io/badge/GSAP-14213D?style=flat-square&logo=greensock&logoColor=D9BE8C" alt="GSAP">
   <img src="https://img.shields.io/badge/WordPress-14213D?style=flat-square&logo=wordpress&logoColor=D9BE8C" alt="WordPress">
